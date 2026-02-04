@@ -1,0 +1,2 @@
+"# card-qr" 
+"# cardpractica" 
